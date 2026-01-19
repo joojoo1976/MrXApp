@@ -1,0 +1,7 @@
+{
+  "name": "Mr. X-Steroid: Longevity & Performance",
+  "description": "A high-performance bodybuilding and longevity platform featuring health tracking, unit conversion, and secure medical insights with a premium Dark and Gold aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
